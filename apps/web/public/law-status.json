@@ -1,9 +1,17 @@
 {
- "checked_at": "2026-11-02",
+ "checked_at": "2026-11-09",
  "baseline": "2026-10-12",
  "status": "CHANGES_FOUND",
  "affected_sources": [],
  "findings": [
+  {
+   "severity": "HIGH",
+   "act": "Data Act (pointer)",
+   "celex": "32023R2854",
+   "relation": "based on it",
+   "by": "32026H2394",
+   "why": "new act adopted under this act (delegated/implementing): may change scope, class or categories"
+  },
   {
    "severity": "MEDIUM",
    "act": "MDR",
