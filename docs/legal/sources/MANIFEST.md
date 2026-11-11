@@ -179,6 +179,18 @@ No delegated act under Art. 7(3), 8(1) or 8(2) is listed. The 2025/2392 implemen
 not listed under "Completed by"; EUR-Lex shows implementing acts via the separate
 "implementing acts based on this document" search, which should be run as well.
 
+**Run 2026-11-09** (issue #1), reviewed 2026-11-11. Titles from the Cellar SPARQL endpoint.
+
+| Severity | Finding | What it is | Effect on the tool |
+|---|---|---|---|
+| HIGH | Data Act `32023R2854` based on it `32026H2394` | Commission Recommendation (EU) 2026/2394 of 29 October 2026 on non-binding model contractual terms on data access and use and non-binding standard contractual clauses for cloud computing contracts | None. A non-binding recommendation, not a delegated or implementing act. The Data Act is a pointer only (OVL-03); no scope, class, route or date effect |
+| MEDIUM | MDR `32017R0745` consolidated as `02017R0745-20261109` | Consolidation including Delegated Regulations (EU) 2026/1359 (class IIb implantable devices exempted from per-device technical documentation assessment) and 2026/1451 (implantable and class III devices exempted from clinical investigations), both of 20 March 2026 | None. They change MDR conformity procedures, not the MDR's scope or the device definition on which the CRA Art. 2(2)(a) exclusion turns. EXC-01 to EXC-03 and CAT-19N unchanged |
+| INFO | Corrigenda `32019R2144R(06)`, `32023R1230R(04)`, `32023R2854R(07)` | Corrigenda without an English version | None on the English text |
+
+| (new after the run) | AI Act `32024R1689` based on it `32026R2487` (2026-11-10) | Commission Implementing Regulation (EU) 2026/2487 on the establishment, development, implementation, operation and supervision of AI regulatory sandboxes (AI Act Art. 58) | None. Sandboxes for testing AI systems; no effect on high-risk classification or on the conformity route under CRA Art. 12, and the tool treats the AI Act as a pointer only |
+
+No rule changed. Baseline accepted 2026-11-11 (`eurlex_watch.py accept`), after checking every new link in it.
+
 ## Not documents — WP4 benchmark targets
 
 Run against the catalogue cases, record screens and outcomes:

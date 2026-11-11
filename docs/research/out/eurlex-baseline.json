@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-12",
+ "generated": "2026-11-11",
  "endpoint": "https://publications.europa.eu/webapi/rdf/sparql",
  "links": {
   "32009L0048|act_consolidated_consolidates_resource_legal|02009L0048-20120323": {
@@ -2146,6 +2146,13 @@
    "relation": "act_consolidated_consolidates_resource_legal",
    "src": "02017R0745-20260719",
    "date": "2026-07-19",
+   "locations": []
+  },
+  "32017R0745|act_consolidated_consolidates_resource_legal|02017R0745-20261109": {
+   "target": "32017R0745",
+   "relation": "act_consolidated_consolidates_resource_legal",
+   "src": "02017R0745-20261109",
+   "date": "2026-11-09",
    "locations": []
   },
   "32017R0745|case-law_interpretes_resource_legal|62024CJ0010": {
@@ -8927,6 +8934,20 @@
    ],
    "english": false
   },
+  "32019R2144|resource_legal_corrects_resource_legal|32019R2144R(06)": {
+   "target": "32019R2144",
+   "relation": "resource_legal_corrects_resource_legal",
+   "src": "32019R2144R(06)",
+   "date": "2026-10-29",
+   "locations": [
+    {
+     "location": "",
+     "raw": null,
+     "from": null
+    }
+   ],
+   "english": false
+  },
   "32019R2144|resource_legal_proposes_to_amend_resource_legal|52021PC0206": {
    "target": "32019R2144",
    "relation": "resource_legal_proposes_to_amend_resource_legal",
@@ -9632,6 +9653,20 @@
    ],
    "english": false
   },
+  "32023R1230|resource_legal_corrects_resource_legal|32023R1230R(04)": {
+   "target": "32023R1230",
+   "relation": "resource_legal_corrects_resource_legal",
+   "src": "32023R1230R(04)",
+   "date": "2026-10-14",
+   "locations": [
+    {
+     "location": "",
+     "raw": null,
+     "from": null
+    }
+   ],
+   "english": false
+  },
   "32023R1230|resource_legal_proposes_to_amend_resource_legal|52025PC0504": {
    "target": "32023R1230",
    "relation": "resource_legal_proposes_to_amend_resource_legal",
@@ -9651,6 +9686,19 @@
    "src": "02023R2854-20231222",
    "date": "2023-12-22",
    "locations": []
+  },
+  "32023R2854|resource_legal_based_on_resource_legal|32026H2394": {
+   "target": "32023R2854",
+   "relation": "resource_legal_based_on_resource_legal",
+   "src": "32026H2394",
+   "date": "2026-10-29",
+   "locations": [
+    {
+     "location": "",
+     "raw": null,
+     "from": null
+    }
+   ]
   },
   "32023R2854|resource_legal_based_on_resource_legal|52025XC05026": {
    "target": "32023R2854",
@@ -9754,6 +9802,20 @@
    "relation": "resource_legal_corrects_resource_legal",
    "src": "32023R2854R(06)",
    "date": "2026-09-24",
+   "locations": [
+    {
+     "location": "",
+     "raw": null,
+     "from": null
+    }
+   ],
+   "english": false
+  },
+  "32023R2854|resource_legal_corrects_resource_legal|32023R2854R(07)": {
+   "target": "32023R2854",
+   "relation": "resource_legal_corrects_resource_legal",
+   "src": "32023R2854R(07)",
+   "date": "2026-10-30",
    "locations": [
     {
      "location": "",
@@ -10520,6 +10582,19 @@
    "relation": "resource_legal_based_on_resource_legal",
    "src": "32026R1755",
    "date": "2026-07-20",
+   "locations": [
+    {
+     "location": "",
+     "raw": null,
+     "from": null
+    }
+   ]
+  },
+  "32024R1689|resource_legal_based_on_resource_legal|32026R2487": {
+   "target": "32024R1689",
+   "relation": "resource_legal_based_on_resource_legal",
+   "src": "32026R2487",
+   "date": "2026-11-10",
    "locations": [
     {
      "location": "",
